@@ -16,20 +16,4 @@ This project analyzes supply chain operations using Power BI.
 5. Logistics & Cost Optimization
 6. Demand Forecast & Risk Analysis## Dashboard Screenshots
 
-### 1. Executive Dashboard
-![Dashboard 1](./Dashboard_SS1.png)
-
-### 2. Inventory Dashboard
-![Dashboard 2](./Dashboard_SS2.png)
-
-### 3. Order & Delivery Dashboard
-![Dashboard 3](./Dashboard_SS3.png)
-
-### 4. Supplier Dashboard
-![Dashboard 4](./Dashboard_SS4.png)
-
-### 5. Logistics Dashboard
-![Dashboard 5](./Dashboard_SS5.png)
-
-### 6. Demand Forecast Dashboard
-![Dashboard 6](./Dashboard_SS6.png)
+![Dashboard](./Dashboard_SS1.png)
